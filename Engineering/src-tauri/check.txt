@@ -1,0 +1,181 @@
+    Updating crates.io index
+     Locking 9 packages to latest compatible versions
+      Adding const-random v0.1.18
+      Adding const-random-macro v0.1.16
+      Adding crunchy v0.2.4
+      Adding dlv-list v0.5.2
+      Adding ordered-multimap v0.7.3
+      Adding rust-ini v0.21.3
+      Adding tauri-plugin-deep-link v2.4.7
+      Adding tiny-keccak v2.0.2
+      Adding windows-registry v0.5.3
+ Downloading crates ...
+  Downloaded windows-registry v0.5.3
+  Downloaded tauri-plugin-deep-link v2.4.7
+   Compiling syn v2.0.117
+    Checking windows-result v0.3.4
+    Checking windows-registry v0.5.3
+   Compiling synstructure v0.13.2
+   Compiling darling_core v0.21.3
+   Compiling serde_derive_internals v0.29.1
+   Compiling zerofrom-derive v0.1.6
+   Compiling yoke-derive v0.8.1
+   Compiling zerovec-derive v0.11.2
+   Compiling serde_derive v1.0.228
+   Compiling displaydoc v0.2.5
+   Compiling thiserror-impl v2.0.18
+   Compiling phf_macros v0.11.3
+   Compiling thiserror-impl v1.0.69
+   Compiling cssparser-macros v0.6.1
+   Compiling ctor v0.2.9
+   Compiling derive_more v0.99.20
+   Compiling cssparser v0.29.6
+   Compiling match_token v0.1.0
+   Compiling schemars_derive v0.8.22
+   Compiling phf v0.11.3
+   Compiling windows-implement v0.60.2
+   Compiling windows-interface v0.59.3
+   Compiling tokio-macros v2.6.0
+   Compiling tracing-attributes v0.1.31
+   Compiling thiserror v1.0.69
+   Compiling zerofrom v0.1.6
+   Compiling thiserror v2.0.18
+   Compiling yoke v0.8.1
+   Compiling webview2-com-sys v0.38.2
+    Checking windows-core v0.61.2
+    Checking tokio v1.49.0
+   Compiling webview2-com-macros v0.8.1
+   Compiling zerovec v0.11.5
+   Compiling zerotrie v0.2.3
+   Compiling futures-macro v0.3.32
+   Compiling serialize-to-javascript-impl v0.1.2
+    Checking tracing v0.1.44
+    Checking windows-collections v0.2.0
+    Checking windows-numerics v0.2.0
+    Checking windows-future v0.2.1
+    Checking softbuffer v0.4.8
+   Compiling selectors v0.24.0
+   Compiling serde_repr v0.1.20
+    Checking tinystr v0.8.2
+   Compiling potential_utf v0.1.4
+   Compiling darling_macro v0.21.3
+    Checking windows v0.61.3
+    Checking futures-util v0.3.32
+   Compiling icu_collections v2.1.1
+   Compiling serde v1.0.228
+   Compiling icu_locale_core v2.1.1
+   Compiling darling v0.21.3
+   Compiling serde_with_macros v3.16.1
+    Checking dpi v0.1.2
+    Checking jsonptr v0.6.3
+    Checking keyboard-types v0.7.0
+    Checking serialize-to-javascript v0.1.2
+    Checking serde_urlencoded v0.7.1
+   Compiling string_cache v0.8.9
+   Compiling cargo-platform v0.1.9
+   Compiling indexmap v1.9.3
+   Compiling markup5ever v0.14.1
+   Compiling cargo_metadata v0.19.2
+   Compiling cargo_toml v0.22.3
+   Compiling json-patch v3.0.1
+   Compiling icu_provider v2.1.1
+   Compiling serde_with v3.16.1
+    Checking muda v0.17.1
+   Compiling html5ever v0.29.1
+   Compiling icu_normalizer v2.1.1
+   Compiling icu_properties v2.1.2
+   Compiling kuchikiki v0.8.8-speedreader
+    Checking idna_adapter v1.2.1
+   Compiling idna v1.1.0
+    Checking tokio-util v0.7.18
+    Checking tower v0.5.3
+    Checking tokio-native-tls v0.3.1
+    Checking url v2.5.8
+    Checking urlpattern v0.3.0
+   Compiling schemars v0.8.22
+    Checking h2 v0.4.13
+    Checking tower-http v0.6.8
+    Checking tauri-utils v2.8.2
+    Checking hyper v1.8.1
+    Checking hyper-util v0.1.20
+    Checking hyper-tls v0.6.0
+    Checking reqwest v0.12.28
+   Compiling tauri-build v2.5.5
+   Compiling tauri-plugin v2.5.3
+   Compiling tauri-codegen v2.5.4
+   Compiling tauri v2.10.2
+   Compiling tauri-plugin-deep-link v2.4.7
+   Compiling tauri-macros v2.5.4
+   Compiling tauri-plugin-opener v2.5.3
+   Compiling tauri-app v0.1.0 (C:\Projects\StickyAI\Engineering\src-tauri)
+    Checking tao v0.34.5
+    Checking webview2-com v0.38.2
+    Checking wry v0.54.2
+    Checking tauri-runtime v2.10.0
+    Checking tauri-runtime-wry v2.10.0
+warning: unused import: `std::path::PathBuf`
+ --> src\slm.rs:2:5
+  |
+2 | use std::path::PathBuf;
+  |     ^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Write`
+ --> src\mcp_client.rs:2:15
+  |
+2 | use std::io::{Write, Read};
+  |               ^^^^^
+
+warning: unused imports: `Value` and `json`
+ --> src\mcp_client.rs:3:18
+  |
+3 | use serde_json::{json, Value};
+  |                  ^^^^  ^^^^^
+
+error[E0599]: no method named `listen` found for mutable reference `&mut tauri::App` in the current scope
+   --> src\lib.rs:37:17
+    |
+ 37 |             app.listen("deep-link://new-url", move |event| {
+    |             ----^^^^^^
+    |
+    = help: items from traits can only be used if the trait is in scope
+help: there is a method `unlisten` with a similar name, but with different arguments
+   --> C:\Users\SUPRATIK\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.10.2\src\lib.rs:891:3
+    |
+891 |   fn unlisten(&self, id: EventId);
+    |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+help: trait `Listener` which provides `listen` is implemented but not in scope; perhaps you want to import it
+    |
+  1 + use tauri::Listener;
+    |
+
+error[E0282]: type annotations needed
+  --> src\lib.rs:37:53
+   |
+37 |             app.listen("deep-link://new-url", move |event| {
+   |                                                     ^^^^^
+38 |                 // event.payload() contains the raw URL string
+39 |                 if let Some(url_str) = event.payload().strip_prefix('"').and_then(|s| s.strip_suffix('"')) {
+   |                                        ----- type must be known at this point
+   |
+help: consider giving this closure parameter an explicit type
+   |
+37 |             app.listen("deep-link://new-url", move |event: /* Type */| {
+   |                                                          ++++++++++++
+
+error[E0282]: type annotations needed
+  --> src\lib.rs:39:84
+   |
+39 |                 if let Some(url_str) = event.payload().strip_prefix('"').and_then(|s| s.strip_suffix('"')) {
+   |                                                                                    ^  - type must be known at this point
+   |
+help: consider giving this closure parameter an explicit type
+   |
+39 |                 if let Some(url_str) = event.payload().strip_prefix('"').and_then(|s: /* Type */| s.strip_suffix('"')) {
+   |                                                                                     ++++++++++++
+
+Some errors have detailed explanations: E0282, E0599.
+For more information about an error, try `rustc --explain E0282`.
+warning: `tauri-app` (lib) generated 3 warnings
+error: could not compile `tauri-app` (lib) due to 3 previous errors; 3 warnings emitted
